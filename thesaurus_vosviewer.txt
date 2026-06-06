@@ -1,0 +1,14 @@
+label	replace by
+sex factors	sex factor
+health care disparity	hehealthcare disparity
+healthcare disparities	hehealthcare disparity
+health care disparities	hehealthcare disparity
+pre-eclampsia	preeclampsia
+preclampsia	preeclampsia
+risk factors	risk factor
+longitudinal studies	longitudinal study
+cohort studies	cohort study
+logistic models	logistic model
+health inequalities	health inequality
+sociodemographics	sociodemographic
+sociodemographic	sociodemographic
