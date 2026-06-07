@@ -1,6 +1,6 @@
 Preprocesamiento de Scopus para Análisis de Co-ocurrencias en VOSviewer 
 Este repositorio contiene un script en Python diseñado para limpiar, normalizar y resolver problemas complejos de lematización en metadatos científicos exportados desde **Scopus** (en formato `.csv`). 
-El objetivo principal es preparar el corpus textual (Títulos y Autores) para ejecutar análisis de redes y co-ocurrencias bibliométricas en **VOSviewer** sin perder la integridad de n-gramas compuestos y términos médicos/sociales críticos. 
+El objetivo principal es preparar el corpus textual (Títulos y Autores) para ejecutar análisis de redes y co-ocurrencias bibliométricas en **VOSviewer** sin perder la integridad. 
 
 Problemas que resuelve este Script:
 1. Inconsistencias de Lematización Estándar:
